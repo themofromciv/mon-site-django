@@ -1,0 +1,1 @@
+pip freeze pour avoir les pip à installer pour mon projet
